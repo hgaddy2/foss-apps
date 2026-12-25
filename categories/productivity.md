@@ -1,6 +1,12 @@
 # 👩‍🔧 Productivity
 [`< go back home`](../README.md)
 
+- **Annapurna**: Offline-first, zero-tracker native Android family cookbook, 7-day meal planner, and hands-free kitchen assistant with Material 3 design.
+
+    ![Stars](https://badgen.net/github/stars/ShashankS1011/Annapurna) ![last commit](https://img.shields.io/github/last-commit/ShashankS1011/Annapurna)
+
+    [`[source]`](https://github.com/ShashankS1011/Annapurna "source")
+
 - **GitJournal**: Mobile first notes integrated with GitJournal. It transparently makes commits in your git repo of choice. The files can be stored in Markdown, Txt or OrgMode
 
     ![Stars](https://badgen.net/github/stars/GitJournal/GitJournal) ![last commit](https://img.shields.io/github/last-commit/GitJournal/GitJournal)
